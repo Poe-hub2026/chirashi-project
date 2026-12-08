@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地域のお店情報 | Chirashi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>まちのチラシ</h1>
+    <p>近くのお店のお得な情報を見つけよう！</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>地域のお店情報</h2>
+        <p>近くのお店の広告やクーポンをチェックできます。</p>
+    </section>
+
+    <section class="categories">
+        <h2>カテゴリーから探す</h2>
+     <button onclick="displayAds('すべて')">すべて</button>
+<button onclick="displayAds('スーパー')">スーパー</button>
+<button onclick="displayAds('レストラン')">レストラン</button>
+<button onclick="displayAds('ドラッグストア')">ドラッグストア</button>  
+    </section>
+
+    <section class="advertisements">
+    <h2>おすすめの広告</h2>
+
+<input
+    type="text"
+    id="search-input"
+    placeholder="お店の名前を入力してください..."
+    oninput="searchAds()"
+>
+
+<div id="ad-list"></div>
+</main>
+
+<footer>
+    <p>© 2026 まちのチラシ Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f5f7fa;
+color: #333;
+}
+
+header {
+background-color: #2e8b57;
+color: white;
+text-align: center;
+padding: 30px 20px;
+}
+
+header h1 {
+font-size: 32px;
+margin-bottom: 10px;
+}
+
+main {
+max-width: 1000px;
+margin: 30px auto;
+padding: 20px;
+}
+
+section {
+background-color: white;
+padding: 25px;
+margin-bottom: 25px;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+margin-bottom: 15px;
+color: #2e8b57;
+}
+
+.categories button {
+background-color: #e6f4ea;
+color: #2e8b57;
+border: none;
+padding: 12px 20px;
+margin: 5px;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.categories button:hover {
+background-color: #2e8b57;
+color: white;
+}
+
+footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 20px;
+}
+.ad-card {
+background-color: #f9fff9;
+border: 1px solid #d5e8d9;
+border-radius: 10px;
+padding: 20px;
+margin-bottom: 15px;
+transition: 0.3s;
+}
+
+.ad-card:hover {
+transform: translateY(-3px);
+box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.ad-card h3 {
+color: #2e8b57;
+margin-bottom: 10px;
+}
+
+.ad-card p {
+margin-bottom: 10px;
+}
+
+.ad-card strong {
+display: inline-block;
+background-color: #fff0d9;
+color: #d97706;
+padding: 8px 12px;
+border-radius: 6px;
+}
+#search-input {
+width: 100%;
+padding: 15px;
+margin-bottom: 20px;
+border: 2px solid #d5e8d9;
+border-radius: 8px;
+font-size: 16px;
+outline: none;
+}
+
+#search-input:focus {
+border-color: #2e8b57;
+box-shadow: 0 0 5px rgba(46,139,87,0.3);
+}
+
+#search-input::placeholder {
+color: #999;
+}
+.coupon-button {
+background-color: #2e8b57;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 8px;
+font-size: 15px;
+cursor: pointer;
+margin-top: 10px;
+}
+
+.coupon-button:hover {
+background-color: #246b45;
+transform: scale(1.03);
+}
